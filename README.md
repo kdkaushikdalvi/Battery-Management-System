@@ -174,6 +174,10 @@ flowchart LR
 Register maps come from **JBD protocol A11** ([`src/lib/registers.ts`](src/lib/registers.ts) and
 [`src/lib/holding-registers.json`](src/lib/holding-registers.json)).
 
+📘 **Full protocol reference:** [`docs/PROTOCOL.md`](docs/PROTOCOL.md) covers frame formats with worked
+examples, the CRC, error codes, value scaling, every input and holding register, and all status, warning
+and protection bits.
+
 ---
 
 ## 💻 Development
@@ -206,6 +210,8 @@ npm run build      # production build into .output/
 │   │   ├── monitor.tsx             # Monitoring page
 │   │   └── parameters.tsx          # Parameters page
 │   └── test/                       # Tests for Modbus framing, modules and routing
+├── docs/
+│   └── PROTOCOL.md                 # Modbus protocol reference
 ├── electron/                       # Windows desktop app
 └── public/                         # Logo and favicon
 ```
