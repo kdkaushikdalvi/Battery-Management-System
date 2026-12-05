@@ -27,13 +27,15 @@ export function AppHeader() {
             <div className="font-mono text-[11px] text-muted-foreground">Protocol A11 · RTU</div>
           </div>
         </div>
-        <nav className="flex flex-wrap gap-1">
+        <nav className="flex flex-wrap gap-1 rounded-lg border border-border bg-secondary/40 p-1">
           {tabs.map((t) => (
             <Link
               key={t.to}
               to={t.to}
-              className="rounded px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-              activeProps={{ className: "bg-accent text-foreground" }}
+              className="relative rounded-md px-3 py-1.5 text-sm font-medium text-muted-foreground transition-all duration-150 hover:bg-accent/60 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring after:absolute after:inset-x-3 after:-bottom-px after:h-0.5 after:rounded-full after:bg-primary after:opacity-0 after:transition-opacity"
+              activeProps={{
+                className: "bg-primary/15 !text-primary shadow-sm ring-1 ring-primary/40 hover:!bg-primary/20 after:opacity-100",
+              }}
               activeOptions={{ exact: true }}
             >
               {t.label}
