@@ -1,0 +1,958 @@
+[
+{
+"address": 6144,
+"name": "Single cell overvoltage alarm value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6145,
+"name": "Single cell overvoltage alarm recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6146,
+"name": "Single cell overvoltage alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Cell voltage"
+},
+{
+"address": 6147,
+"name": "Single overvoltage protection value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6148,
+"name": "Single overvoltage protection recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6149,
+"name": "Single overvoltage protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Cell voltage"
+},
+{
+"address": 6150,
+"name": "Single cell undervoltage alarm value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6151,
+"name": "Single cell undervoltage alarm recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6152,
+"name": "Single cell undervoltage alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Cell voltage"
+},
+{
+"address": 6153,
+"name": "Single undervoltage protection value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6154,
+"name": "Single undervoltage protection recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Cell voltage"
+},
+{
+"address": 6155,
+"name": "Single cell undervoltage protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Cell voltage"
+},
+{
+"address": 6156,
+"name": "Total pressure overpressure alarm value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6157,
+"name": "Total pressure overpressure alarm recovery value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6158,
+"name": "Total pressure overpressure alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Pack voltage"
+},
+{
+"address": 6159,
+"name": "Total voltage overvoltage protection value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6160,
+"name": "Total pressure overvoltage protection recovery value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6161,
+"name": "Total voltage overvoltage protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Pack voltage"
+},
+{
+"address": 6162,
+"name": "Total voltage undervoltage alarm value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6163,
+"name": "Total voltage undervoltage alarm recovery value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6164,
+"name": "Total voltage undervoltage alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Pack voltage"
+},
+{
+"address": 6165,
+"name": "Total voltage undervoltage protection value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6166,
+"name": "Total voltage undervoltage protection recovery value",
+"scale": 0.01,
+"offset": 0.0,
+"unit": "V",
+"group": "Pack voltage"
+},
+{
+"address": 6167,
+"name": "Total voltage undervoltage protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Pack voltage"
+},
+{
+"address": 6168,
+"name": "Charging overcurrent alarm value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6169,
+"name": "Charging overcurrent alarm recovery value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6170,
+"name": "Charging overcurrent alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Current"
+},
+{
+"address": 6171,
+"name": "Charge overcurrent protection value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6172,
+"name": "Charging overcurrent protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Current"
+},
+{
+"address": 6173,
+"name": "Charge overcurrent recovery delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "S",
+"group": "Current"
+},
+{
+"address": 6174,
+"name": "Charge overcurrent lock times",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "Times",
+"group": "Current"
+},
+{
+"address": 6175,
+"name": "Charge overcurrent 2 protection value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6176,
+"name": "Charge overcurrent 2 protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Current"
+},
+{
+"address": 6177,
+"name": "Charge overcurrent 2 recovery delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "S",
+"group": "Current"
+},
+{
+"address": 6178,
+"name": "Discharge overcurrent alarm value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6179,
+"name": "Discharge overcurrent alarm recovery value",
+"scale": 0.1,
+"offset": 0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6180,
+"name": "Discharge overcurrent alarm delay",
+"scale": 1,
+"offset": 0,
+"unit": "mS",
+"group": "Current"
+},
+{
+"address": 6181,
+"name": "Discharge overcurrent protection value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6182,
+"name": "Discharge overcurrent protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Current"
+},
+{
+"address": 6183,
+"name": "Discharge overcurrent recovery delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "S",
+"group": "Current"
+},
+{
+"address": 6184,
+"name": "Discharge overcurrent lock times",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "Times",
+"group": "Current"
+},
+{
+"address": 6185,
+"name": "Discharge overcurrent 2 protection value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "Current"
+},
+{
+"address": 6186,
+"name": "Discharge overcurrent 2 protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Current"
+},
+{
+"address": 6187,
+"name": "Discharge overcurrent 2 recovery delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "S",
+"group": "Current"
+},
+{
+"address": 6188,
+"name": "Charging high temperature warning value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6189,
+"name": "Charging high temperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6190,
+"name": "Charging high temperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6191,
+"name": "Charging high temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6192,
+"name": "Charging high temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6193,
+"name": "Charging high temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6194,
+"name": "Charging under-temperature warning value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6195,
+"name": "Charging under-temperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6196,
+"name": "Charging under-temperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6197,
+"name": "Charging under-temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6198,
+"name": "Charging under-temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6199,
+"name": "Charging under-temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6200,
+"name": "Discharge high temperature warning value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6201,
+"name": "Discharge high temperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6202,
+"name": "Discharge high temperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6203,
+"name": "Discharge high temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6204,
+"name": "Discharge high temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6205,
+"name": "Discharge high temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6206,
+"name": "Discharge undertemperature alarm value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6207,
+"name": "Discharge undertemperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6208,
+"name": "Discharge undertemperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6209,
+"name": "Discharge under-temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6210,
+"name": "Discharge under-temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6211,
+"name": "Discharge under-temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6212,
+"name": "MOS high temperature warning value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6213,
+"name": "MOS high temperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6214,
+"name": "MOS high temperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6215,
+"name": "MOS high temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6216,
+"name": "MOS high temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6217,
+"name": "MOS high temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6218,
+"name": "Ambient high temperature alarm value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6219,
+"name": "Ambient high temperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6220,
+"name": "Ambient high temperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6221,
+"name": "Ambient high temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6222,
+"name": "Ambient high temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6223,
+"name": "Ambient high temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6224,
+"name": "Low ambient temperature warning value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6225,
+"name": "Ambient low temperature alarm recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6226,
+"name": "Ambient low temperature alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6227,
+"name": "Ambient low temperature protection value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6228,
+"name": "Ambient low temperature protection recovery value",
+"scale": 0.1,
+"offset": -50.0,
+"unit": "℃",
+"group": "Temperature"
+},
+{
+"address": 6229,
+"name": "Ambient low temperature protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "ms",
+"group": "Temperature"
+},
+{
+"address": 6230,
+"name": "Temperature difference too large alarm value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "℃",
+"group": "Difference & SOC"
+},
+{
+"address": 6231,
+"name": "Temperature difference too large alarm recovery value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "℃",
+"group": "Difference & SOC"
+},
+{
+"address": 6232,
+"name": "Excessive temperature difference alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Difference & SOC"
+},
+{
+"address": 6233,
+"name": "Temperature difference protection value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "℃",
+"group": "Difference & SOC"
+},
+{
+"address": 6234,
+"name": "Temperature difference protection recovery value",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "℃",
+"group": "Difference & SOC"
+},
+{
+"address": 6235,
+"name": "Temperature difference too large protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Difference & SOC"
+},
+{
+"address": 6236,
+"name": "Pressure difference too large alarm value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Difference & SOC"
+},
+{
+"address": 6237,
+"name": "Overpressure alarm recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Difference & SOC"
+},
+{
+"address": 6238,
+"name": "Excessive pressure difference alarm delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Difference & SOC"
+},
+{
+"address": 6239,
+"name": "Over-voltage protection value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Difference & SOC"
+},
+{
+"address": 6240,
+"name": "Overpressure protection recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mV",
+"group": "Difference & SOC"
+},
+{
+"address": 6241,
+"name": "Overvoltage protection delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Difference & SOC"
+},
+{
+"address": 6242,
+"name": "SOC low warning value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "%",
+"group": "Difference & SOC"
+},
+{
+"address": 6243,
+"name": "SOC low alarm recovery value",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "%",
+"group": "Difference & SOC"
+},
+{
+"address": 6244,
+"name": "SOC low warning delay",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "mS",
+"group": "Difference & SOC"
+},
+{
+"address": 6656,
+"name": "Year",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"group": "System & control"
+},
+{
+"address": 6657,
+"name": "Month-Day",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "Month - high 8 bits",
+"group": "System & control"
+},
+{
+"address": 6658,
+"name": "Hour-Minute",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "hour - high 8 bits",
+"group": "System & control"
+},
+{
+"address": 6659,
+"name": "Seconds-weeks",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "Seconds - high 8 bits",
+"group": "System & control"
+},
+{
+"address": 6660,
+"name": "MOS Control",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0xA5XX: Enable / XX indicates the location. / BIT0: indicates discharge MOS / BIT1: indicates charging MOS / For example, 0xA501: turn on discharge and turn off",
+"group": "System & control"
+},
+{
+"address": 6661,
+"name": "RS485 inverter protocol configuration",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0:Pylon / 1: Growatt / 2:Voltronic / 3: LXP / 4: Deye / 5: INVT / 6: SRNE / 7: IY / 8:SMK",
+"group": "System & control"
+},
+{
+"address": 6662,
+"name": "CAN inverter protocol configuration",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0:Pylon / 1: Growatt / 2: GoodWe / 3: Sofor / 4: Victron / 5: Voltronic / 6: LXP / 7: Deye / 8: Ginlong / 9: SMA / 10: VMII / 11: SRNE / 12: INVT / 13: SOROUPS / 14: MUST / 15: Solar",
+"group": "System & control"
+},
+{
+"address": 6663,
+"name": "RS485 Baud Rate",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0:9600 / 1:19200 / 2:38400 / 3:115200",
+"group": "System & control"
+},
+{
+"address": 6664,
+"name": "CAN baud rate",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0:500K / 1:100K / 2:125K / 3:250K",
+"group": "System & control"
+},
+{
+"address": 6665,
+"name": "Charging requirement voltage",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "V",
+"group": "System & control"
+},
+{
+"address": 6666,
+"name": "Charging demand current",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "System & control"
+},
+{
+"address": 6667,
+"name": "Charging requirement voltage",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "V",
+"group": "System & control"
+},
+{
+"address": 6668,
+"name": "Charging demand current",
+"scale": 0.1,
+"offset": 0.0,
+"unit": "A",
+"group": "System & control"
+},
+{
+"address": 6669,
+"name": "Balanced mode",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0: Charge",
+"group": "System & control"
+},
+{
+"address": 6670,
+"name": "Control Commands",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0xA510: Turn off the ambient light / 0xA5A5: Shutdown and hibernation",
+"group": "System & control"
+},
+{
+"address": 6671,
+"name": "Master control commands",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "0x1111: Disable shutdown by pressing key / Other buttons to shut down",
+"group": "System & control"
+},
+{
+"address": 6672,
+"name": "BMS Power Consumption",
+"scale": 1.0,
+"offset": 0.0,
+"unit": "",
+"note": "mA, maximum setting 500mA",
+"group": "System & control"
+}
+]

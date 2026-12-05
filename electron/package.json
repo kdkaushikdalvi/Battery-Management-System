@@ -1,0 +1,61 @@
+{
+  "name": "belding-bms-modbus",
+  "productName": "Belding BMS Modbus",
+  "version": "1.0.0",
+  "description": "Belding BMS Modbus configuration tool",
+  "author": "Belding",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "build:web": "npm --prefix .. run build && node prepare.cjs",
+    "start": "npm run build:web && electron .",
+    "dist": "npm run build:web && electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^39.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.belding.bms-modbus",
+    "productName": "Belding BMS Modbus",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "icon.png",
+      "dist/**/*",
+      "package.json"
+    ],
+    "asar": false,
+    "win": {
+      "icon": "icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Belding BMS Modbus"
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-portable.exe"
+    }
+  },
+  "allowScripts": {
+    "electron@39.8.10": true,
+    "electron-winstaller@5.4.0": true
+  }
+}
